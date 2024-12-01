@@ -1,6 +1,6 @@
 Nebula's coding style is more or less inherited from the original Nebula Device codebase, made by RadonLabs at the time.
 
-* Indetation is Allman style with 4 whitespaces, so spaces not tabs
+* Indentation is Allman style with 4 whitespaces, so spaces not tabs
 
 ```
 while (a != b)
